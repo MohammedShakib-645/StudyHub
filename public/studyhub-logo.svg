@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="shBg" x1="8" y1="6" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FACC15" />
+      <stop offset="55%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+    <linearGradient id="shBook" x1="16" y1="18" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#shBg)" />
+  <path
+    d="M15 21.5C15 19.567 16.567 18 18.5 18H28.5C30.433 18 32 19.567 32 21.5V45.5C30.4 44.2 28.4 43.5 26.2 43.5H18.5C16.567 43.5 15 41.933 15 40V21.5Z"
+    fill="url(#shBook)"
+  />
+  <path
+    d="M49 21.5C49 19.567 47.433 18 45.5 18H35.5C33.567 18 32 19.567 32 21.5V45.5C33.6 44.2 35.6 43.5 37.8 43.5H45.5C47.433 43.5 49 41.933 49 40V21.5Z"
+    fill="url(#shBook)"
+    opacity="0.92"
+  />
+  <path d="M27.5 25.5L39.5 32L27.5 38.5V25.5Z" fill="#FFFFFF" />
+</svg>

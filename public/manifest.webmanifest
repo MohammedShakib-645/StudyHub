@@ -1,0 +1,17 @@
+{
+  "name": "StudyHub — Personal Learning Universe",
+  "short_name": "StudyHub",
+  "description": "Offline-first personal B.Tech learning platform with integrated YouTube Studio, syllabus tracker, OPFS PDF reader, and AI study tools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080a0f",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
